@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order Confirmation | Amazon Style Shop</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body onload="initConfirmation()">
+  <header class="navbar">
+    <a class="logo" href="index.html">amaz<span>on</span></a>
+    <div class="nav-right">
+      <span id="userGreeting"></span>
+      <a id="loginLink" href="login.html">Hello, sign in</a>
+      <a class="cart-link" href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <main class="confirm-wrap">
+    <div class="card confirm-card">
+      <h2>✅ Thank you! Your order is confirmed</h2>
+      <p>We’ve emailed your order confirmation. You can track your order in Your Orders.</p>
+      <h3>Order Items</h3>
+      <div id="confirmItems" class="summary-list"></div>
+      <div class="summary-line total"><span>Grand Total</span><span id="confirmTotal">₹0</span></div>
+      <a class="btn" href="index.html">Continue shopping</a>
+    </div>
+  </main>
+
+  <footer class="footer mini">
+    <p class="copy">© 2025 Amazon-Style Shop (demo)</p>
+  </footer>
+</body>
+</html>

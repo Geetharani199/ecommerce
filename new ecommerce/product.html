@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadProductPage()">
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">BeautyStore</a>
+      <input type="text" id="searchBox" placeholder="Search..." onkeyup="searchProducts()">
+      <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+      <span id="userGreeting"></span>
+      <a href="login.html" id="loginLink">Sign In</a>
+    </nav>
+  </header>
+
+  <main class="product-detail">
+    <div class="product-images">
+      <img id="prodImg" src="" alt="Product">
+    </div>
+    
+    <div class="product-info">
+      <h2 id="prodName"></h2>
+      <p id="prodDesc"></p>
+      <h3 id="prodPrice"></h3>
+
+      <div class="color-section">
+        <h4>Available Colors:</h4>
+        <div id="colorOptions"></div>
+      </div>
+
+      <div class="buy-options">
+        <button onclick="addDetailToCart()" class="btn">Add to Cart</button>
+        <button onclick="buyNow()" class="btn btn-primary">Buy Now</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 BeautyStore | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

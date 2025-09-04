@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazon Style Shop</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body onload="initHome()">
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <a class="logo" href="index.html">Amaz<span>on</span></a>
+
+    <div class="nav-center">
+      <select id="categorySelect">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="beauty">Beauty</option>
+        <option value="fashion">Fashion</option>
+        <option value="books">Books</option>
+        <option value="home">Home</option>
+      </select>
+      <input id="searchInput" type="text" placeholder="Search Amazon..." />
+      <button class="searchBtn" onclick="applyFilters()">🔍</button>
+    </div>
+
+    <div class="nav-right">
+      <span id="userGreeting"></span>
+      <a id="loginLink" href="login.html">Hello, sign in</a>
+      <a class="cart-link" href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+    </div>
+  </header>
+
+  <!-- Categories quick bar -->
+  <nav class="quickbar">
+    <span class="qb-item" onclick="setCategory('all')">All</span>
+    <span class="qb-item" onclick="setCategory('electronics')">Electronics</span>
+    <span class="qb-item" onclick="setCategory('beauty')">Beauty</span>
+    <span class="qb-item" onclick="setCategory('fashion')">Fashion</span>
+    <span class="qb-item" onclick="setCategory('books')">Books</span>
+    <span class="qb-item" onclick="setCategory('home')">Home</span>
+    <div class="price-filters">
+      <input id="minPrice" type="number" placeholder="Min ₹" />
+      <input id="maxPrice" type="number" placeholder="Max ₹" />
+      <button class="btn" onclick="applyFilters()">Filter</button>
+      <button class="btn ghost" onclick="resetFilters()">Reset</button>
+    </div>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <section class="carousel">
+    <div class="slide active">
+      <img src="ban.jpg" alt="Offer 1"/>
+      <div class="caption">
+        <h2>Big Festival Sale</h2>
+        <p>Up to 70% off on top categories</p>
+        <a href="#deals" class="btn">Shop Deals</a>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="banner.jpg" alt="Offer 2"/>
+      <div class="caption">
+        <h2>Beauty Bonanza</h2>
+        <p>Glow up with flat 40% off</p>
+        <a href="#beauty" class="btn">Explore Beauty</a>
+      </div>
+    </div>
+    <button class="prev" onclick="prevSlide()">❮</button>
+    <button class="next" onclick="nextSlide()">❯</button>
+  </section>
+
+  <!-- Product Sections -->
+  <main class="container">
+    <section class="section">
+      <h2 id="deals">Today’s Deals</h2>
+      <div id="dealsRow" class="product-row"></div>
+    </section>
+
+    <section class="section">
+      <h2>Electronics</h2>
+      <div id="electronicsRow" class="product-row"></div>
+    </section>
+
+    <section class="section">
+      <h2 id="beauty">Beauty & Personal Care</h2>
+      <div id="beautyRow" class="product-row"></div>
+    </section>
+
+    <section class="section">
+      <h2>Fashion</h2>
+      <div id="fashionRow" class="product-row"></div>
+    </section>
+  
+
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <a class="backtop" href="#">Back to top</a>
+    <div class="cols">
+      <div><h4>Get to Know Us</h4><a>About</a><a>Careers</a><a>Press</a></div>
+      <div><h4>Connect</h4><a>Facebook</a><a>Instagram</a><a>Twitter</a></div>
+      <div><h4>Make Money</h4><a>Sell</a><a>Advertise</a><a>Affiliate</a></div>
+      <div><h4>Help</h4><a>Returns</a><a>Shipping</a><a>Support</a></div>
+    </div>
+    <p class="copy">© 2025 Amazon-Style Shop (demo)</p>
+  </footer>
+</body>
+</html>
